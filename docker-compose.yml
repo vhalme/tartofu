@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: tartofu
+      POSTGRES_PASSWORD: tartofu_dev
+      POSTGRES_DB: tartofu
+    ports:
+      - "5433:5432"
+    volumes:
+      - tartofu_pg:/var/lib/postgresql/data
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tartofu -d tartofu"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  tartofu_pg:

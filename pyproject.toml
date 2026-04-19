@@ -1,0 +1,39 @@
+[project]
+name = "tartofu"
+version = "0.1.0"
+description = "LLM-in-the-loop trading decision app sniffing out theses across many data sources"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "sqlalchemy>=2.0",
+    "psycopg[binary]>=3.2",
+    "pgvector>=0.3",
+    "streamlit>=1.40",
+    "httpx>=0.27",
+    "alembic>=1.14",
+    "pyyaml>=6.0",
+    "yfinance>=1.3.0",
+    "anthropic>=0.96.0",
+    "ib-insync>=0.9.86",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "honcho>=2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

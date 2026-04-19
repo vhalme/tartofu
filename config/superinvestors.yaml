@@ -1,0 +1,71 @@
+# SEC 13F filers we track for the cluster-adds discovery screen.
+#
+# `cik` is the SEC's Central Index Key for the filer itself (not the securities they hold).
+# Pad to 10 digits with leading zeros (EDGAR format).
+#
+# The seed script verifies each CIK against EDGAR's submissions API and fills in
+# the canonical name. If a CIK is wrong, the seed logs the mismatch.
+#
+# Find a filer's CIK: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=NAME
+#
+# Starter list — verify and expand as needed.
+superinvestors:
+  - cik: "0001067983"
+    name: Berkshire Hathaway Inc
+    notes: Warren Buffett / Charlie Munger
+
+  - cik: "0001336528"
+    name: Pershing Square Capital Management
+    notes: Bill Ackman
+
+  - cik: "0001649339"
+    name: Scion Asset Management
+    notes: Michael Burry
+
+  - cik: "0001040273"
+    name: Third Point LLC
+    notes: Dan Loeb
+
+  - cik: "0001061165"
+    name: Baupost Group
+    notes: Seth Klarman
+
+  - cik: "0000949509"
+    name: Oaktree Capital Management
+    notes: Howard Marks
+
+  - cik: "0001006438"
+    name: Appaloosa Management
+    notes: David Tepper
+
+  - cik: "0001603466"
+    name: Point72 Asset Management
+    notes: Steve Cohen
+
+  - cik: "0001167483"
+    name: Tiger Global Management
+    notes: Chase Coleman
+
+  - cik: "0001135730"
+    name: Coatue Management
+    notes: Philippe Laffont
+
+  - cik: "0001079114"
+    name: Greenlight Capital
+    notes: David Einhorn
+
+  - cik: "0001061768"
+    name: Lone Pine Capital
+    notes: Stephen Mandel
+
+  - cik: "0001536411"
+    name: Duquesne Family Office
+    notes: Stanley Druckenmiller
+
+  - cik: "0000921669"
+    name: Icahn Capital
+    notes: Carl Icahn
+
+  - cik: "0001418814"
+    name: ValueAct Capital
+    notes: Mason Morfit
